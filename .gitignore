@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Environment
+.env
+backend/.env
+frontend/.env
+
+# ML Models (large files)
+ml/saved_model/*.keras
+ml/saved_model/*.pkl
+ml/saved_model/*.h5
+
+# Node
+node_modules/
+frontend/dist/
+
+# IDE
+.vscode/
+.idea/

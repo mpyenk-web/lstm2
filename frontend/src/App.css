@@ -1,0 +1,29 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: #f0f4f8;
+  font-family: 'Segoe UI', Inter, system-ui, sans-serif;
+  color: #1e293b;
+}
+
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: #e2e8f0; }
+::-webkit-scrollbar-thumb { background: #94a3b8; border-radius: 3px; }
+
+@keyframes toastFadeIn {
+  from { opacity: 0; transform: translateX(40px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+@keyframes toastFadeOut {
+  from { opacity: 1; transform: translateX(0); }
+  to   { opacity: 0; transform: translateX(40px); }
+}
+.toast-enter  { animation: toastFadeIn  0.3s ease forwards; }
+.toast-exit   { animation: toastFadeOut 0.5s ease forwards; }
+.toast-enter:hover, .toast-exit:hover { box-shadow: 0 8px 24px rgba(220,38,38,0.18) !important; }
+
+table { border-collapse: collapse; width: 100%; }
+th, td { padding: 8px 12px; text-align: left; }
+thead tr { background: #f8fafc; }
+tbody tr:hover { background: #f1f5f9; }
+tbody tr { border-bottom: 1px solid #e2e8f0; }
